@@ -40,3 +40,6 @@
   .find-layout { grid-template-columns: 1fr; }
   .filters { position: static; }
 }
+
+.fj-link { color: inherit; }
+.fj-link:hover { color: var(--blue); }
