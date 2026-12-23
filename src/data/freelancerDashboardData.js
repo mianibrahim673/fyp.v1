@@ -29,7 +29,7 @@ export const earnings = [
 ];
 
 export const recommendedJobs = [
-  { title: "React dashboard for fintech", client: "Orbit Labs", match: 92, price: "Fixed • $800–$1,200", tags: ["React", "Tailwind", "REST API"], proposals: 12, posted: "2h ago", connects: 6 },
-  { title: "Brand identity for edtech app", client: "Kite Studio", match: 88, price: "Fixed • $500", tags: ["Figma", "Branding", "Logo"], proposals: 7, posted: "5h ago", connects: 6 },
-  { title: "Landing page + CMS setup", client: "Northwind Co.", match: 81, price: "Hourly • $18–$25/hr", tags: ["Next.js", "Strapi"], proposals: 19, posted: "1d ago", connects: 6 },
+  { id: 1, title: "React dashboard for fintech", client: "Orbit Labs", match: 92, price: "Fixed • $800–$1,200", tags: ["React", "Tailwind", "REST API"], proposals: 12, posted: "2h ago", connects: 6 },
+  { id: 2, title: "Brand identity for edtech app", client: "Kite Studio", match: 88, price: "Fixed • $500", tags: ["Figma", "Branding", "Logo"], proposals: 7, posted: "5h ago", connects: 6 },
+  { id: 3, title: "Landing page + CMS setup", client: "Northwind Co.", match: 81, price: "Hourly • $18–$25/hr", tags: ["Next.js", "Strapi"], proposals: 19, posted: "1d ago", connects: 6 },
 ];

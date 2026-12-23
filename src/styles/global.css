@@ -136,3 +136,6 @@ a { text-decoration: none; }
   .contract-info { flex: 1; width: auto; }
   .progress { flex: 1 1 100%; order: 5; }
 }
+
+.fj-link { color: inherit; }
+.fj-link:hover { color: var(--blue); }
