@@ -1,25 +1,57 @@
-# fyp.v1 – SkillNexus.ai front end
+# SkillLoop (working name)
 
-React + Vite.
+A web platform that joins e-learning, skill exchange and freelancing.
 
-Screens:
-1. Freelancer Dashboard – `/dashboard` (`src/pages/FreelancerDashboard.jsx`)
-2. Find Jobs – `/find-jobs` (`src/pages/FindJobs.jsx`)
+- `server`: Node.js, Express and MongoDB (Mongoose)
+- `web`: React with Vite
 
-    npm install
-    npm run dev          # http://localhost:5173
-    npm run build
-    npm run ship -- "message"   # build + commit + push
+## What you need
 
-Add a screen: create `src/pages/<ScreenName>.jsx`, add a `<Route>` in `src/App.jsx`.
+- Node.js LTS (20.19 or newer)
+- Git
+- A MongoDB database, either installed locally or on MongoDB Atlas
 
+## Run the server
 
-## Server (Express + MongoDB)
+```powershell
+cd server
+npm install
+Copy-Item .env.example .env
+npm run dev
+```
 
-    cd server
-    npm install
-    Copy-Item .env.example .env    # then fill in your own values
-    npm run dev                    # http://localhost:5000/api/health
+Before `npm run dev`, open `server/.env` and fill in your own values.
+Check it at http://localhost:5000/api/health
 
-The website reads the server address from `VITE_API_URL` in a root `.env` file (copy `.env.example`).
+## Run the website
+
+In a second terminal:
+
+```powershell
+cd web
+npm install
+Copy-Item .env.example .env
+npm run dev
+```
+
+Open http://localhost:5173. The home page shows whether the server answers.
+
+## Settings
+
+| File | Name | Meaning |
+| --- | --- | --- |
+| `server/.env` | `PORT` | Port the server listens on |
+| `server/.env` | `MONGO_URI` | MongoDB connection string |
+| `server/.env` | `JWT_SECRET` | Long random text for signing logins (used from the login story on) |
+| `server/.env` | `WEB_URL` | Website address allowed to call the server |
+| `web/.env` | `VITE_API_URL` | Server address, ending in `/api` |
+
 Never commit a `.env` file. Values starting with `VITE_` are visible in the browser, so never put a secret there.
+
+## Branches
+
+One branch per Jira story, for example `feature/AELP-13-registration`, merged into `main` through a pull request.
+
+## Product name
+
+Change it in `web/src/config/brand.js`.

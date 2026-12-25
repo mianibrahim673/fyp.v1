@@ -1,6 +1,11 @@
-node_modules
-dist
-.env
-.vercel
+node_modules/
+dist/
+uploads/
 
-uploads
+# Secrets: only the .env.example files are shared
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
